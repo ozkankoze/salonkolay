@@ -272,6 +272,62 @@ export const salonlar: Salon[] = [
     demo: true,
     ingilizce: true,
   },
+  {
+    slug: "kadirdelicay",
+    ad: "Kadir Deliçay Hair Designer",
+    kisaAd: "Kadir Deliçay",
+    slogan: "Saç Tasarım & Renk · Seyhan, Adana",
+    hakkindaBaslik: "İbo Osman Caddesi'nde",
+    hakkinda:
+      "Kadir Deliçay Hair Designer Seyhan'da; kesim, renk ve bakım üzerine çalışıyor. Balyaj, ombre ve röfle gibi renk işlerinde saçın kendi yapısına göre ilerliyoruz. Randevunuzu aşağıdan alabilir, dilediğiniz ustayı seçebilirsiniz.",
+    telefon: "905424937023",
+    instagram: "kadirdelicay.hairdesigner",
+    adres: "Yeşilyurt Mah. İbo Osman Cad. No:129/2, Seyhan / Adana",
+    haritaUrl:
+      "https://www.google.com/maps/search/?api=1&query=Ye%C5%9Filyurt+Mah.+%C4%B0bo+Osman+Cad.+No%3A129%2F2+Seyhan+Adana",
+
+    // Instagram'daki siyah–altın çizgi
+    renk: "#C2A14D",
+    koyu: "#1C1A17",
+    zemin: "#FAF8F4",
+    acikZemin: "#FFFFFF",
+
+    // Fiyatlar kampanyaya göre değiştiği için başlangıç fiyatı olarak
+    // giriliyor; aralıklı olanların açıklamasında üst sınır yazıyor.
+    hizmetler: [
+      { id: "kesim", ad: "Kesim", dakika: 45, fiyat: 800, grup: "Saç" },
+      { id: "fon", ad: "Fön", dakika: 45, fiyat: 200, aciklama: "Saç boyuna göre 200–300 ₺", grup: "Saç" },
+      { id: "masa", ad: "Maşa", dakika: 45, fiyat: 500, grup: "Saç" },
+      { id: "dip-boya", ad: "Dip Boya", dakika: 90, fiyat: 800, grup: "Renk" },
+      { id: "tum-boya", ad: "Tüm Boya", dakika: 120, fiyat: 1000, aciklama: "Saç boyuna göre 1.000–1.500 ₺", grup: "Renk" },
+      { id: "rofle", ad: "Röfle", dakika: 150, fiyat: 5000, grup: "Renk" },
+      { id: "ombre", ad: "Ombre / Sombre", dakika: 180, fiyat: 5000, grup: "Renk" },
+      { id: "balyaj", ad: "Balyaj", dakika: 180, fiyat: 5000, aciklama: "Kısa saçta 5.000 ₺'den başlar", grup: "Renk" },
+      { id: "brezilya", ad: "Brezilya Fönü", dakika: 150, fiyat: 1500, aciklama: "1.500 ₺'den başlar", grup: "Bakım" },
+    ],
+
+    personel: [
+      { id: "kadir", ad: "Kadir Deliçay", unvan: "Saç tasarım" },
+      { id: "inna", ad: "İnna Ursu" },
+      { id: "durusu", ad: "Durusu" },
+      { id: "nisa", ad: "Nisa" },
+      { id: "asya", ad: "Asya" },
+    ],
+
+    // Pazar kapalı, diğer günler 07:30 – 22:00
+    calisma: [
+      { gun: 0, acilis: "00:00", kapanis: "00:00", kapali: true },
+      { gun: 1, acilis: "07:30", kapanis: "22:00" },
+      { gun: 2, acilis: "07:30", kapanis: "22:00" },
+      { gun: 3, acilis: "07:30", kapanis: "22:00" },
+      { gun: 4, acilis: "07:30", kapanis: "22:00" },
+      { gun: 5, acilis: "07:30", kapanis: "22:00" },
+      { gun: 6, acilis: "07:30", kapanis: "22:00" },
+    ],
+    aralikDk: 30,
+    ufukGun: 30,
+    kategoriler: ["kadin-kuaforu"],
+  },
 ];
 
 /** Koddaki tohum kaydı. Canlı veri için `salonVeri.ts` kullanılır. */
