@@ -306,8 +306,22 @@ export const salonlar: Salon[] = [
       { id: "brezilya", ad: "Brezilya Fönü", dakika: 150, fiyat: 1500, aciklama: "1.500 ₺'den başlar", grup: "Bakım" },
     ],
 
+    // Fotoğraflar salonun kendi Instagram hesabından (@kadirdelicay.hairdesigner).
+    kapak: "/salon/kadirdelicay/kapak.jpg",
+    galeri: [
+      { url: "/salon/kadirdelicay/g1.jpg", grup: "Saç", baslik: "Kesim ve fön sonrası" },
+      { url: "/salon/kadirdelicay/g2.jpg", grup: "Saç", baslik: "Topuz" },
+      { url: "/salon/kadirdelicay/g3.jpg", grup: "Saç", baslik: "Uzun dalga" },
+      { url: "/salon/kadirdelicay/g4.jpg", grup: "Renk", baslik: "Balyaj" },
+      { url: "/salon/kadirdelicay/g5.jpg", grup: "Renk", baslik: "Bakır ombre" },
+      { url: "/salon/kadirdelicay/g6.jpg", grup: "Renk", baslik: "Platin" },
+      { url: "/salon/kadirdelicay/g7.jpg", grup: "Renk", baslik: "Sarı balyaj" },
+      { url: "/salon/kadirdelicay/g8.jpg", grup: "Bakım", baslik: "Brezilya fönü sonrası" },
+      { url: "/salon/kadirdelicay/g9.jpg", grup: "Bakım", baslik: "Bakım sonrası" },
+    ],
+
     personel: [
-      { id: "kadir", ad: "Kadir Deliçay", unvan: "Saç tasarım" },
+      { id: "kadir", ad: "Kadir Deliçay", unvan: "Saç tasarım", foto: "/ekip/kadirdelicay/kadir.jpg" },
       { id: "inna", ad: "İnna Ursu" },
       { id: "durusu", ad: "Durusu" },
       { id: "nisa", ad: "Nisa" },
