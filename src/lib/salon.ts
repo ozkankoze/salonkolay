@@ -342,6 +342,72 @@ export const salonlar: Salon[] = [
     ufukGun: 30,
     kategoriler: ["kadin-kuaforu"],
   },
+
+  {
+    slug: "hamzaoztas",
+    ad: "Hamza Öztaş Hair Stylist",
+    kisaAd: "Hamza Öztaş",
+    slogan: "Saç Tasarım, Renk & Kaynak · Siirt",
+    hakkindaBaslik: "Siirt'te kişiye özel saç tasarımı",
+    hakkinda:
+      "Hamza Öztaş; kesim, renk ve saç kaynağı üzerine çalışan bir saç tasarımcısı. Balyaj, ombre, röfle gibi renk işlerinde ve saç kaynağında kişiye özel çözümler sunuyor. Randevunuzu aşağıdan alabilirsiniz.",
+    telefon: "905443597569",
+    instagram: "hamzaoztas_official",
+    adres: "Bahçelievler Mah. Gençlik Spor Bir Sokak (Veysel Öztaş Hair Studio altı), Merkez / Siirt",
+    haritaUrl:
+      "https://www.google.com/maps/search/?api=1&query=Veysel+%C3%96zta%C5%9F+Hair+Studio+Bah%C3%A7elievler+Siirt",
+
+    // Modern, beyaz tuğla + siyah sarkıt aydınlatma; sıcak bej aksan
+    renk: "#A9875B",
+    koyu: "#17110C",
+    zemin: "#F8F5F0",
+    acikZemin: "#FFFFFF",
+
+    // Fiyatlar henüz girilmedi; Hamza fiyat verirse eklenecek.
+    hizmetler: [
+      { id: "kesim", ad: "Kesim", dakika: 45, grup: "Saç" },
+      { id: "fon", ad: "Fön", dakika: 45, grup: "Saç" },
+      { id: "keratin", ad: "Keratin / Bakım", dakika: 90, grup: "Saç" },
+      { id: "dip-boya", ad: "Dip Boya", dakika: 90, grup: "Renk" },
+      { id: "tum-boya", ad: "Tüm Boya", dakika: 120, grup: "Renk" },
+      { id: "rofle", ad: "Röfle", dakika: 150, grup: "Renk" },
+      { id: "ombre", ad: "Ombre / Sombre", dakika: 180, grup: "Renk" },
+      { id: "balyaj", ad: "Balyaj", dakika: 180, grup: "Renk" },
+      { id: "kaynak", ad: "Saç Kaynağı", dakika: 180, aciklama: "Extension — uzunluğa göre süre değişir", grup: "Kaynak" },
+    ],
+
+    // Fotoğraflar salonun kendi Instagram hesabından (@hamzaoztas_official).
+    kapak: "/salon/hamzaoztas/kapak.jpg",
+    galeri: [
+      { url: "/salon/hamzaoztas/g1.jpg", grup: "Saç", baslik: "Kesim ve fön" },
+      { url: "/salon/hamzaoztas/g2.jpg", grup: "Saç", baslik: "Uzun saç şekillendirme" },
+      { url: "/salon/hamzaoztas/g3.jpg", grup: "Saç", baslik: "Fön sonrası" },
+      { url: "/salon/hamzaoztas/g4.jpg", grup: "Renk", baslik: "Küllü balyaj" },
+      { url: "/salon/hamzaoztas/g5.jpg", grup: "Renk", baslik: "Balyaj çalışması" },
+      { url: "/salon/hamzaoztas/g6.jpg", grup: "Renk", baslik: "Sarı balyaj" },
+      { url: "/salon/hamzaoztas/g7.jpg", grup: "Renk", baslik: "Parlak kahve" },
+      { url: "/salon/hamzaoztas/g8.jpg", grup: "Renk", baslik: "Platin" },
+      { url: "/salon/hamzaoztas/g9.jpg", grup: "Kaynak", baslik: "Saç kaynağı sonrası" },
+    ],
+
+    personel: [
+      { id: "hamza", ad: "Hamza Öztaş", unvan: "Saç tasarım", foto: "/ekip/hamzaoztas/hamza.jpg" },
+    ],
+
+    // Pazar kapalı, diğer günler 09:00 – 19:00
+    calisma: [
+      { gun: 0, acilis: "00:00", kapanis: "00:00", kapali: true },
+      { gun: 1, acilis: "09:00", kapanis: "19:00" },
+      { gun: 2, acilis: "09:00", kapanis: "19:00" },
+      { gun: 3, acilis: "09:00", kapanis: "19:00" },
+      { gun: 4, acilis: "09:00", kapanis: "19:00" },
+      { gun: 5, acilis: "09:00", kapanis: "19:00" },
+      { gun: 6, acilis: "09:00", kapanis: "19:00" },
+    ],
+    aralikDk: 30,
+    ufukGun: 30,
+    kategoriler: ["kadin-kuaforu"],
+  },
 ];
 
 /** Koddaki tohum kaydı. Canlı veri için `salonVeri.ts` kullanılır. */
