@@ -139,19 +139,19 @@ export const salonlar: Salon[] = [
     slug: "pinar",
     ad: "Pınar Kuaför",
     kisaAd: "Pınar",
-    slogan: "Kuaför & Güzellik · Kadıköy, İstanbul",
-    sloganEn: "Hair & Beauty · Kadıköy, İstanbul",
+    slogan: "Kuaför & Güzellik · Ataşehir, İstanbul",
+    sloganEn: "Hair & Beauty · Ataşehir, İstanbul",
     logo: "/logo/pinar-pembe.png",
-    hakkindaBaslik: "On yıldır aynı sokakta",
-    hakkindaBaslikEn: "Ten years on the same street",
+    hakkindaBaslik: "Salih Omurtak Caddesi'nde",
+    hakkindaBaslikEn: "On Salih Omurtak Avenue",
     hakkinda:
-      "Pınar Kuaför 2015'ten beri Kadıköy'de. Kesim, renk ve bakım üzerine çalışıyoruz; herkese aynı şeyi değil, saçınıza uyanı öneriyoruz. İlk gelişinizde ne istediğinizi konuşmadan makası elimize almıyoruz.",
+      "Pınar Kuaför, Ataşehir Esatpaşa'da. Kesim, renk ve bakım üzerine çalışıyoruz; herkese aynı şeyi değil, saçınıza uyanı öneriyoruz. İlk gelişinizde ne istediğinizi konuşmadan makası elimize almıyoruz.",
     hakkindaEn:
-      "Pınar Kuaför has been in Kadıköy since 2015. We work with cuts, colour and care \u2014 not the same look for everyone, but the one that suits your hair. On your first visit we talk it through before we pick up the scissors.",
-    telefon: "905370108611",
+      "Pınar Kuaför is in Ataşehir, İstanbul. We work with cuts, colour and care \u2014 not the same look for everyone, but the one that suits your hair. On your first visit we talk it through before we pick up the scissors.",
+    telefon: "905353430736",
     instagram: "pinarkuafor",
-    adres: "Caferağa Mah. Moda Cad. No:12/A, Kadıköy / İstanbul",
-    haritaUrl: "https://maps.google.com/?q=Moda+Caddesi+Kad%C4%B1k%C3%B6y",
+    adres: "Esatpaşa Mah. Salih Omurtak Cad. No:64/A, Ataşehir / İstanbul",
+    haritaUrl: "https://www.google.com/maps/search/?api=1&query=Salih+Omurtak+Cad.+No%3A64%2FA+Ata%C5%9Fehir+%C4%B0stanbul",
 
     renk: "#B84A6E",
     koyu: "#46202F",
@@ -173,47 +173,9 @@ export const salonlar: Salon[] = [
       { url: "/salon/k3.jpg", grup: "Bakım", grupEn: "Care", baslik: "Keratin bakımı", baslikEn: "Keratin treatment" },
       { url: "/salon/s3.jpg", grup: "Saç", grupEn: "Hair" },
     ],
-    rakamlar: [
-      { sayi: "10+", etiket: "yıllık deneyim", etiketEn: "years of experience" },
-      { sayi: "4.000+", etiket: "misafir", etiketEn: "guests" },
-      { sayi: "4,9", etiket: "Google puanı", etiketEn: "Google rating" },
-    ],
-    yorumlar: [
-      {
-        ad: "Elif T.",
-        puan: 5,
-        metin:
-          "Uzun süredir saçımı kimseye emanet edemiyordum. Pınar Hanım önce ne istediğimi dinledi, sonra kendi önerisini söyledi. Çıkan sonuç beklediğimden iyiydi.",
-        metinEn:
-          "For a long time I could not trust my hair to anyone. Pınar listened to what I wanted first, then gave her own suggestion. The result was better than I expected.",
-        tarih: "2 hafta önce",
-        tarihEn: "2 weeks ago",
-      },
-      {
-        ad: "Merve K.",
-        puan: 5,
-        metin:
-          "Balyaj için gittim, dört saat sürdü ama hiç sıkılmadım. Ekip çok ilgili, çay kahve eksik olmadı. Rengi tam istediğim gibi tutturdular.",
-        metinEn:
-          "I went in for balayage; it took four hours and I was never bored. The team is attentive and the tea never ran out. They matched the colour exactly as I wanted.",
-        tarih: "1 ay önce",
-        tarihEn: "1 month ago",
-      },
-      {
-        ad: "Seda A.",
-        puan: 5,
-        metin:
-          "Randevu sayfasından saat seçip gittim, beklemeden içeri aldılar. Daha önce telefonla uğraşıyordum, böylesi çok daha rahat.",
-        metinEn:
-          "I picked a time on the booking page and walked straight in with no waiting. I used to deal with phone calls; this is far easier.",
-        tarih: "1 ay önce",
-        tarihEn: "1 month ago",
-      },
-    ],
-
     hizmetler: [
-      { id: "h1", ad: "Kadın saç kesimi", adEn: "Women's haircut", dakika: 45, fiyat: 850, grup: "Saç", grupEn: "Hair" },
-      { id: "h2", ad: "Fön", adEn: "Blow-dry", dakika: 30, fiyat: 450, grup: "Saç", grupEn: "Hair" },
+      { id: "h1", ad: "Kadın saç kesimi", adEn: "Women's haircut", dakika: 45, grup: "Saç", grupEn: "Hair" },
+      { id: "h2", ad: "Fön", adEn: "Blow-dry", dakika: 30, grup: "Saç", grupEn: "Hair" },
       {
         id: "h3",
         ad: "Saç boyası",
@@ -234,27 +196,18 @@ export const salonlar: Salon[] = [
         grup: "Renk",
         grupEn: "Colour",
       },
-      { id: "h5", ad: "Keratin bakım", adEn: "Keratin treatment", dakika: 90, fiyat: 3500, grup: "Bakım", grupEn: "Care" },
-      { id: "h8", ad: "Saç bakım maskesi", adEn: "Hair mask", dakika: 40, fiyat: 950, grup: "Bakım", grupEn: "Care" },
-      { id: "h6", ad: "Manikür", adEn: "Manicure", dakika: 45, fiyat: 600, grup: "Tırnak & bakım", grupEn: "Nails & beauty" },
-      { id: "h7", ad: "Kaş alımı", adEn: "Eyebrow shaping", dakika: 15, fiyat: 250, grup: "Tırnak & bakım", grupEn: "Nails & beauty" },
+      { id: "h5", ad: "Keratin bakım", adEn: "Keratin treatment", dakika: 90, grup: "Bakım", grupEn: "Care" },
+      { id: "h8", ad: "Saç bakım maskesi", adEn: "Hair mask", dakika: 40, grup: "Bakım", grupEn: "Care" },
+      { id: "h6", ad: "Manikür", adEn: "Manicure", dakika: 45, grup: "Tırnak & bakım", grupEn: "Nails & beauty" },
+      { id: "h7", ad: "Kaş alımı", adEn: "Eyebrow shaping", dakika: 15, grup: "Tırnak & bakım", grupEn: "Nails & beauty" },
     ],
     personel: [
       {
-        id: "p1",
-        ad: "Pınar",
-        unvan: "Kurucu · Renk uzmanı",
-        unvanEn: "Founder · Colour specialist",
-        foto: "/ekip/p1.jpg",
-      },
-      { id: "p2", ad: "Melis", unvan: "Saç tasarım", unvanEn: "Hair stylist", foto: "/ekip/p2.jpg" },
-      {
-        id: "p3",
-        ad: "Derya",
-        unvan: "Tırnak & bakım",
-        unvanEn: "Nails & beauty",
-        hizmetler: ["h6", "h7"],
-        foto: "/ekip/p3.jpg",
+        id: "sevinc",
+        ad: "Sevinç Pınar Köse",
+        unvan: "Kurucu · Saç tasarım",
+        unvanEn: "Founder · Hair stylist",
+        foto: "/ekip/pinar/sevinc.jpg",
       },
     ],
     calisma: [
@@ -269,7 +222,6 @@ export const salonlar: Salon[] = [
     aralikDk: 15,
     ufukGun: 14,
     kategoriler: ["kadin-kuaforu"],
-    demo: true,
     ingilizce: true,
   },
   {
